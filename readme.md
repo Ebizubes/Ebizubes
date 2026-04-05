@@ -1,20 +1,21 @@
-hi, i'm ebrahim zuberi 👋
-computer science @ University of Waterloo | software + data | builder
+## hi, i'm ebrahim zuberi 👋
+cs @ university of waterloo | software + data | builder  
 
-🚀 high level
-bridge — studying cs to connect technical skills with real-world impact
-shipped — built projects across web, mobile, and extensions
-learning — exploring data science, ai, and full-stack systems
+### 🚀 high level
+- studying computer science to build practical, real-world systems  
+- building projects across web, mobile, and extensions  
+- exploring data, ai, and scalable systems  
 
-🛠 languages and tools
-core stack: python, typescript, javascript, c++, react, node.js, swiftui
-data & tools: pandas, numpy, supabase
-cloud & dev: git, linux
+### 🛠 languages and tools
+- python, typescript, javascript, c++  
+- react, node.js, swiftui  
+- pandas, numpy, supabase  
+- git, linux  
 
-⚡ cool facts
-built multiple full-stack and ios projects
-interested in building scalable, user-focused systems
+### ⚡ cool facts
+- built multiple full-stack and ios projects  
+- interested in creating user-focused, scalable applications  
 
-🤝 connect with me
-github: github.com/Ebizubes
-linkedin: linkedin.com/in/ebizub/
+### 🤝 connect
+- github: https://github.com/Ebizubes 
+- linkedin: https://linkedin.com/in/ebizub/  
